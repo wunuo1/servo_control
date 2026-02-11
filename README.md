@@ -6,9 +6,7 @@ servo_control package仅实现舵机控制
 
 find_package(servo_control REQUIRED)
 
-include_directories(
-  ${servo_control_INCLUDE_DIRS}
-)
+ament_target_dependencies(${PROJECT_NAME} servo_control)
 
 # 接口说明
 |接口        |参数说明        |效果说明  |
